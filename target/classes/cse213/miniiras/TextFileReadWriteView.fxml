@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="477.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.miniiras.TextFileReadWriteViewController">
+   <children>
+      <Label layoutX="38.0" layoutY="33.0" prefHeight="17.0" prefWidth="194.0" text="Enter a text to write to a text file:" />
+      <TextArea fx:id="inputTextArea" layoutX="38.0" layoutY="63.0" prefHeight="110.0" prefWidth="531.0" />
+      <Button layoutX="41.0" layoutY="189.0" mnemonicParsing="false" onAction="#createNewTextFileButtonOnAction" prefHeight="25.0" prefWidth="253.0" text="Create a New file with the content" />
+      <Button layoutX="307.0" layoutY="189.0" mnemonicParsing="false" onAction="#appendContentToTextFileButtonOnAction" prefHeight="25.0" prefWidth="262.0" text="Select a text file and append the content" />
+      <Button layoutX="38.0" layoutY="229.0" mnemonicParsing="false" onAction="#readFromTextFileButtonOnAction" prefHeight="25.0" prefWidth="531.0" text="Select a text file and show its content" />
+      <Label fx:id="outputLabel" alignment="TOP_LEFT" layoutX="41.0" layoutY="277.0" prefHeight="170.0" prefWidth="531.0" style="-fx-background-color: aqua; -fx-border-color: blue;" />
+   </children>
+</AnchorPane>
